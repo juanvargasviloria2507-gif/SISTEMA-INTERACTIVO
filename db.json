@@ -1,0 +1,19 @@
+{
+  "products": [
+    {
+      "name": "Queso Cheedar",
+      "price": 10000,
+      "id": "krK7EzDt7zA"
+    },
+    {
+      "name": "Arroz",
+      "price": 5000,
+      "id": "EgrsWIGSOxM"
+    },
+    {
+      "name": "Azucar",
+      "price": 1500,
+      "id": "RVWd6NHMkcw"
+    }
+  ]
+}
